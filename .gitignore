@@ -11,3 +11,6 @@ test-results/
 .DS_Store
 .vscode/
 .idea/
+server/data/
+*.sqlite-wal
+*.sqlite-shm
