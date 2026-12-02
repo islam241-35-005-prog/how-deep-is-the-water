@@ -1,0 +1,40 @@
+# Ownership per docs/WORK_BREAKDOWN.md section 6. The owner must approve changes to their paths.
+# TODO(Member 1): replace MEMBER2_GITHUB / MEMBER3_GITHUB with real GitHub usernames.
+
+# ---- Member 1: shared foundation, intake, volunteers ----
+*                                           @islam241-35-005-prog
+/.github/                                   @islam241-35-005-prog
+/docs/CONTRACTS.md                          @islam241-35-005-prog @MEMBER2_GITHUB @MEMBER3_GITHUB
+/server/src/app.js                          @islam241-35-005-prog
+/server/src/index.js                        @islam241-35-005-prog
+/server/src/shared/                         @islam241-35-005-prog
+/server/src/modules/intake/                 @islam241-35-005-prog
+/server/src/modules/volunteers/             @islam241-35-005-prog
+/server/migrations/2*                       @islam241-35-005-prog
+/server/seeds/20_*                          @islam241-35-005-prog
+/server/tests/intake/                       @islam241-35-005-prog
+/server/tests/volunteers/                   @islam241-35-005-prog
+/client/src/features/intake/                @islam241-35-005-prog
+/client/src/features/volunteers/            @islam241-35-005-prog
+/e2e/submit-report.spec.ts                  @islam241-35-005-prog
+
+# ---- Member 2: places and location intelligence ----
+/server/src/modules/locations/              @MEMBER2_GITHUB
+/server/migrations/1*                       @MEMBER2_GITHUB
+/server/seeds/10_*                          @MEMBER2_GITHUB
+/server/tests/locations/                    @MEMBER2_GITHUB
+/client/src/features/locations/             @MEMBER2_GITHUB
+/e2e/link-unresolved.spec.ts                @MEMBER2_GITHUB
+/docs/member-2-locations.md                 @MEMBER2_GITHUB
+
+# ---- Member 3: live status and dashboard ----
+/server/src/modules/status/                 @MEMBER3_GITHUB
+/server/migrations/3*                       @MEMBER3_GITHUB
+/server/seeds/30_*                          @MEMBER3_GITHUB
+/server/scenarios/                          @MEMBER3_GITHUB
+/server/tests/status/                       @MEMBER3_GITHUB
+/server/tests/integration/                  @MEMBER3_GITHUB
+/client/src/features/dashboard/             @MEMBER3_GITHUB
+/e2e/dashboard-conflict.spec.ts             @MEMBER3_GITHUB
+/e2e/full-flow.spec.ts                      @MEMBER3_GITHUB
+/docs/member-3-status.md                    @MEMBER3_GITHUB
